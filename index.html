@@ -479,10 +479,11 @@
               <path d="M3 10a9.1 9.1 0 0 1 15-5l3 3m0-5v5h-5M21 14a9.1 9.1 0 0 1-15 5l-3-3m0 5v-5h5"/>
             </svg>
           </button>
-          <a class="social" href="https://github.com/devthakar2906" aria-label="Dev on GitHub" title="GitHub" target="_blank" rel="noopener noreferrer">
+          <!-- Explicit tab stops keep the links reachable with Tab in WebKit. -->
+          <a class="social" href="https://github.com/devthakar2906" tabindex="0" aria-label="Dev on GitHub" title="GitHub" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#github"/></svg>
           </a>
-          <a class="social" href="https://www.linkedin.com/in/dev-thakar-448055362/" aria-label="Dev on LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+          <a class="social" href="https://www.linkedin.com/in/dev-thakar-448055362/" tabindex="0" aria-label="Dev on LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#linkedin"/></svg>
           </a>
         </div>
@@ -499,7 +500,7 @@
             </svg>
             <div>
               <h2>
-                <a class="project" href="https://radiologyai.pages.dev/newlandingpagev1" target="_blank" rel="noopener noreferrer">
+                <a class="project" href="https://radiologyai.pages.dev/" tabindex="0" target="_blank" rel="noopener noreferrer">
                   RadiologyAI demo
                   <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
                 </a>
